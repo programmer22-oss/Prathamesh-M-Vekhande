@@ -38,15 +38,15 @@ Git, GitHub, VS Code, Colab, Postman
 
 🔹 **Flask ToDo App (CRUD + Auth)**  
 A complete ToDo web app with login, REST API, database & clean UI.  
-🔗 https://github.com/yourusername/flask-todo-app
+🔗 https://github.com/programmer22-oss/flask-todo-app
 
 🔹 **Expense Tracker (Python + pandas)**  
 Reads CSV, categorizes transactions, shows monthly charts.  
-🔗 https://github.com/yourusername/expense-tracker
+🔗 https://github.com/programmer22-oss/expense-tracker
 
 🔹 **Automation Suite (Selenium + Python)**  
 Automated form filling, scraping & testing scripts.  
-🔗 https://github.com/yourusername/automation-suite
+🔗 https://github.com/programmer22-oss/automation-suite
 
 ---
 
@@ -63,7 +63,7 @@ Automated form filling, scraping & testing scripts.
 
 ### 🤝 Connect with Me
 - LinkedIn: https://linkedin.com/in/yourusername  
-- Email: yourname@gmail.com
+- Email: prathameshvekhande12@gmail.com
 
 ---
 
